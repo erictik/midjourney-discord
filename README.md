@@ -48,8 +48,10 @@ npm install
 export SERVER_ID="108250087147832934"
 export CHANNEL_ID="109489299228171884"
 export SALAI_TOKEN="your-salai-token"
-export SALAI_DAVINCI_TOKENTOKEN="Token of Discord bot"
+export DAVINCI_TOKEN="Token of Discord bot"
 ```
+`DAVINCI_TOKEN` is the Discord bot token used by discord.js for login. It is separate from `SALAI_TOKEN`. Never post either value in an issue.
+
 4. run the example
 ```
 npm run dev
